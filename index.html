@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EventEase – Event Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="brand">Event<span>Ease</span></div>
+  <nav id="nav">
+    <button data-view="home" class="active">Home</button>
+    <button data-view="events">Explore Events</button>
+    <button data-view="my">My Registrations</button>
+    <button data-view="admin">Admin</button>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="view active">
+    <div class="hero">
+      <h1>Find it. Join it.<br>Run it with <em>EventEase</em>.</h1>
+      <p>One place for participants to discover and register for college events, and for organisers to publish, approve and track everything.</p>
+      <div class="row"><button class="btn" data-view="events">Explore events</button><button class="btn ghost" data-view="admin">Organiser login</button></div>
+    </div>
+    <div id="homeStats" class="stats"></div>
+    <h2 class="h">Upcoming events</h2>
+    <div id="featured" class="grid"></div>
+  </section>
+
+  <section id="events" class="view">
+    <h2 class="h">Explore events</h2>
+    <div class="toolbar">
+      <input id="q" placeholder="Search by title, venue or description">
+      <select id="cat"></select>
+      <select id="avail"><option value="">All events</option><option value="open">Seats available</option></select>
+    </div>
+    <div id="eventList" class="grid"></div>
+  </section>
+
+  <section id="my" class="view">
+    <h2 class="h">My registrations</h2>
+    <form id="myForm" class="toolbar">
+      <input id="myEmail" type="email" placeholder="Enter your registered email" required>
+      <button class="btn">Show my registrations</button>
+    </form>
+    <div id="myList"></div>
+  </section>
+
+  <section id="admin" class="view">
+    <h2 class="h">Organiser panel</h2>
+    <div id="adminBody"></div>
+  </section>
+</main>
+
+<div id="modal" class="modal"></div>
+<div id="toast" class="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
